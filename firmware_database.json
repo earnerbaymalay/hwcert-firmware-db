@@ -1,79 +1,110 @@
 {
-  "version": "1.0",
-  "updated": "2026-11-28T00:00:00Z",
-  "description": "HWCert Firmware Database - Known firmware versions for hardware components",
-  "entries": [
-    {
+  "version": 1,
+  "last_updated": "2026-11-28T00:00:00Z",
+  "entries": {
+    "samsung-970-evo-plus-1tb": {
+      "device_id": "samsung-970-evo-plus-1tb",
       "vendor": "Samsung",
-      "product": "970 EVO Plus 1TB",
       "model": "MZ-V7S1T0",
-      "current_firmware": "2B2QEXM7",
-      "release_date": "2023-08-15",
-      "url": "https://semiconductor.samsung.com/consumer-ssd/support/tools/",
-      "notes": "Performance and stability improvements"
+      "current_version": "2B2QEXM7",
+      "latest_version": "2B2QEXM7",
+      "release_date": "2023-08-15T00:00:00Z",
+      "severity": "Info",
+      "description": "Performance and stability improvements",
+      "download_url": "https://semiconductor.samsung.com/consumer-ssd/support/tools/",
+      "checksum": null,
+      "size_bytes": 0
     },
-    {
+    "samsung-980-pro-1tb": {
+      "device_id": "samsung-980-pro-1tb",
       "vendor": "Samsung",
-      "product": "980 PRO 1TB",
       "model": "MZ-V8P1T0",
-      "current_firmware": "5B2QGXA7",
-      "release_date": "2023-10-10",
-      "url": "https://semiconductor.samsung.com/consumer-ssd/support/tools/",
-      "notes": "Thermal throttling fix"
+      "current_version": "5B2QGXA7",
+      "latest_version": "5B2QGXA7",
+      "release_date": "2023-10-10T00:00:00Z",
+      "severity": "Info",
+      "description": "Thermal throttling fix",
+      "download_url": "https://semiconductor.samsung.com/consumer-ssd/support/tools/",
+      "checksum": null,
+      "size_bytes": 0
     },
-    {
+    "wd-black-sn850x-1tb": {
+      "device_id": "wd-black-sn850x-1tb",
       "vendor": "Western Digital",
-      "product": "WD Black SN850X 1TB",
       "model": "WDS100T2X0E",
-      "current_firmware": "620270WD",
-      "release_date": "2023-09-01",
-      "url": "https://support.wdc.com/downloads.aspx",
-      "notes": "Game mode optimization"
+      "current_version": "620270WD",
+      "latest_version": "620270WD",
+      "release_date": "2023-09-01T00:00:00Z",
+      "severity": "Info",
+      "description": "Game mode optimization",
+      "download_url": "https://support.wdc.com/downloads.aspx",
+      "checksum": null,
+      "size_bytes": 0
     },
-    {
+    "crucial-p5-plus-1tb": {
+      "device_id": "crucial-p5-plus-1tb",
       "vendor": "Crucial",
-      "product": "P5 Plus 1TB",
       "model": "CT1000P5PSSD8",
-      "current_firmware": "P5PMA101",
-      "release_date": "2023-07-20",
-      "url": "https://www.crucial.com/support/firmware.aspx",
-      "notes": "Power management fix"
+      "current_version": "P5PMA101",
+      "latest_version": "P5PMA101",
+      "release_date": "2023-07-20T00:00:00Z",
+      "severity": "Info",
+      "description": "Power management fix",
+      "download_url": "https://www.crucial.com/support/firmware.aspx",
+      "checksum": null,
+      "size_bytes": 0
     },
-    {
+    "intel-optane-905p-960gb": {
+      "device_id": "intel-optane-905p-960gb",
       "vendor": "Intel",
-      "product": "Optane 905P 960GB",
       "model": "SSDPE21K960G",
-      "current_firmware": "L2010370",
-      "release_date": "2022-12-05",
-      "url": "https://www.intel.com/content/www/us/en/support/articles/000005534/memory-and-storage.html",
-      "notes": "Legacy firmware, no updates expected"
+      "current_version": "L2010370",
+      "latest_version": "L2010370",
+      "release_date": "2022-12-05T00:00:00Z",
+      "severity": "Info",
+      "description": "Legacy firmware, no updates expected",
+      "download_url": "https://www.intel.com/content/www/us/en/support/articles/000005534/memory-and-storage.html",
+      "checksum": null,
+      "size_bytes": 0
     },
-    {
+    "dell-precision-5570-bios": {
+      "device_id": "dell-precision-5570-bios",
       "vendor": "Dell",
-      "product": "Precision 5570 BIOS",
       "model": "Precision 5570",
-      "current_firmware": "1.14.0",
-      "release_date": "2023-11-15",
-      "url": "https://www.dell.com/support/home/drivers",
-      "notes": "Security updates, CPU microcode"
+      "current_version": "1.14.0",
+      "latest_version": "1.14.0",
+      "release_date": "2023-11-15T00:00:00Z",
+      "severity": "Info",
+      "description": "Security updates, CPU microcode",
+      "download_url": "https://www.dell.com/support/home/drivers",
+      "checksum": null,
+      "size_bytes": 0
     },
-    {
+    "lenovo-thinkpad-x1-carbon-gen11-bios": {
+      "device_id": "lenovo-thinkpad-x1-carbon-gen11-bios",
       "vendor": "Lenovo",
-      "product": "ThinkPad X1 Carbon Gen 11 BIOS",
       "model": "21HM",
-      "current_firmware": "1.30",
-      "release_date": "2023-10-20",
-      "url": "https://support.lenovo.com/us/en/downloads",
-      "notes": "Thunderbolt fixes, battery optimization"
+      "current_version": "1.30",
+      "latest_version": "1.30",
+      "release_date": "2023-10-20T00:00:00Z",
+      "severity": "Info",
+      "description": "Thunderbolt fixes, battery optimization",
+      "download_url": "https://support.lenovo.com/us/en/downloads",
+      "checksum": null,
+      "size_bytes": 0
     },
-    {
+    "asus-rog-maximus-z790-hero-bios": {
+      "device_id": "asus-rog-maximus-z790-hero-bios",
       "vendor": "ASUS",
-      "product": "ROG Maximus Z790 Hero BIOS",
       "model": "ROG MAXIMUS Z790 HERO",
-      "current_firmware": "2503",
-      "release_date": "2023-11-01",
-      "url": "https://www.asus.com/motherboards-components/motherboards/rog-maximus/rog-maximus-z790-hero/helpdesk_bios/",
-      "notes": "Intel 14th gen support, memory compatibility"
+      "current_version": "2503",
+      "latest_version": "2503",
+      "release_date": "2023-11-01T00:00:00Z",
+      "severity": "Info",
+      "description": "Intel 14th gen support, memory compatibility",
+      "download_url": "https://www.asus.com/motherboards-components/motherboards/rog-maximus/rog-maximus-z790-hero/helpdesk_bios/",
+      "checksum": null,
+      "size_bytes": 0
     }
-  ]
+  }
 }
