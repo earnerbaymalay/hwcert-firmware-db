@@ -1,0 +1,79 @@
+{
+  "version": "1.0",
+  "updated": "2026-11-28T00:00:00Z",
+  "description": "HWCert Firmware Database - Known firmware versions for hardware components",
+  "entries": [
+    {
+      "vendor": "Samsung",
+      "product": "970 EVO Plus 1TB",
+      "model": "MZ-V7S1T0",
+      "current_firmware": "2B2QEXM7",
+      "release_date": "2023-08-15",
+      "url": "https://semiconductor.samsung.com/consumer-ssd/support/tools/",
+      "notes": "Performance and stability improvements"
+    },
+    {
+      "vendor": "Samsung",
+      "product": "980 PRO 1TB",
+      "model": "MZ-V8P1T0",
+      "current_firmware": "5B2QGXA7",
+      "release_date": "2023-10-10",
+      "url": "https://semiconductor.samsung.com/consumer-ssd/support/tools/",
+      "notes": "Thermal throttling fix"
+    },
+    {
+      "vendor": "Western Digital",
+      "product": "WD Black SN850X 1TB",
+      "model": "WDS100T2X0E",
+      "current_firmware": "620270WD",
+      "release_date": "2023-09-01",
+      "url": "https://support.wdc.com/downloads.aspx",
+      "notes": "Game mode optimization"
+    },
+    {
+      "vendor": "Crucial",
+      "product": "P5 Plus 1TB",
+      "model": "CT1000P5PSSD8",
+      "current_firmware": "P5PMA101",
+      "release_date": "2023-07-20",
+      "url": "https://www.crucial.com/support/firmware.aspx",
+      "notes": "Power management fix"
+    },
+    {
+      "vendor": "Intel",
+      "product": "Optane 905P 960GB",
+      "model": "SSDPE21K960G",
+      "current_firmware": "L2010370",
+      "release_date": "2022-12-05",
+      "url": "https://www.intel.com/content/www/us/en/support/articles/000005534/memory-and-storage.html",
+      "notes": "Legacy firmware, no updates expected"
+    },
+    {
+      "vendor": "Dell",
+      "product": "Precision 5570 BIOS",
+      "model": "Precision 5570",
+      "current_firmware": "1.14.0",
+      "release_date": "2023-11-15",
+      "url": "https://www.dell.com/support/home/drivers",
+      "notes": "Security updates, CPU microcode"
+    },
+    {
+      "vendor": "Lenovo",
+      "product": "ThinkPad X1 Carbon Gen 11 BIOS",
+      "model": "21HM",
+      "current_firmware": "1.30",
+      "release_date": "2023-10-20",
+      "url": "https://support.lenovo.com/us/en/downloads",
+      "notes": "Thunderbolt fixes, battery optimization"
+    },
+    {
+      "vendor": "ASUS",
+      "product": "ROG Maximus Z790 Hero BIOS",
+      "model": "ROG MAXIMUS Z790 HERO",
+      "current_firmware": "2503",
+      "release_date": "2023-11-01",
+      "url": "https://www.asus.com/motherboards-components/motherboards/rog-maximus/rog-maximus-z790-hero/helpdesk_bios/",
+      "notes": "Intel 14th gen support, memory compatibility"
+    }
+  ]
+}
