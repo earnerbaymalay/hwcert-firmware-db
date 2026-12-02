@@ -4,7 +4,7 @@
 
 ![Active](https://img.shields.io/badge/Active-569cd6?style=flat-square)
 ![Schema v2](https://img.shields.io/badge/schema-v2-d4a843?style=flat-square)
-![MIT OR Apache-2.0](https://img.shields.io/badge/license-MIT_OR_Apache--2.0-000000?style=flat-square)
+![Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-000000?style=flat-square)
 ![CyberSecure](https://img.shields.io/badge/CyberSecure-Nocta_Dark-000000?style=flat-square)
 
 </div>
