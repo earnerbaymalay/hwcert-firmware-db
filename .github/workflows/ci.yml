@@ -11,7 +11,7 @@ permissions:
 
 jobs:
   validate:
-    name: Schema Validation
+    name: Schema Validation & Tests
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
@@ -22,5 +22,20 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Check Python syntax
+        run: python3 -m py_compile scripts/validate-db.py scripts/test_validate_db.py
+
+      - name: Run validator unit tests
+        run: python3 -m unittest discover -s scripts -p "test_*.py" -v
+
       - name: Validate firmware_database.json
         run: python3 scripts/validate-db.py --db firmware_database.json
+
+      - name: Verify offline tarball packaging
+        run: |
+          DB_VERSION=$(python3 -c "import json; print(json.load(open('firmware_database.json'))['version'])")
+          mkdir -p dist/hwcert-firmware-db
+          cp firmware_database.json CHANGELOG.md LICENSE dist/hwcert-firmware-db/
+          tar -czf "dist/hwcert-firmware-db-v${DB_VERSION}.tar.gz" -C dist hwcert-firmware-db
+          (cd dist && sha256sum "hwcert-firmware-db-v${DB_VERSION}.tar.gz" > SHA256SUMS.txt)
+          (cd dist && sha256sum -c SHA256SUMS.txt)

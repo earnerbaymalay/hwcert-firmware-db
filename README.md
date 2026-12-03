@@ -77,8 +77,10 @@ pwsh -NoProfile -File scripts/validate-db.ps1
 hwcert-firmware-db/
 ├── .github/workflows/
 │   ├── ci.yml
-│   └── deploy-pages.yml
+│   ├── deploy-pages.yml
+│   └── release-tarball.yml
 ├── scripts/
+│   ├── test_validate_db.py
 │   ├── validate-db.ps1
 │   └── validate-db.py
 ├── firmware_database.json
@@ -87,6 +89,25 @@ hwcert-firmware-db/
 ├── LICENSE
 └── README.md
 ```
+
+## Offline Snapshot Tarballs
+
+Each tagged release (`v*`) or manual dispatch of `Build Offline Firmware DB Snapshot` validates `firmware_database.json` and packages a checksummed archive (`hwcert-firmware-db-<tag>.tar.gz` + `SHA256SUMS.txt`) for air-gapped `hwcert` / `diagbox` kits:
+
+```bash
+sha256sum -c SHA256SUMS.txt
+tar -xzf hwcert-firmware-db-v2.tar.gz
+```
+
+## Update Cadence
+
+- **Critical / High advisories** (data-loss bugs, drive bricking, security CVEs): added out-of-band within 48 hours of vendor confirmation, bumping the top-level `version` and `last_updated` fields.
+- **Routine baseline refreshes** (NVMe SSDs, enterprise/client UEFI/BIOS, Thunderbolt, BMC): batched monthly and tagged as a versioned offline tarball release.
+- **Automated deployment:** pushes to `master` that modify `firmware_database.json` run the strict schema gate before publishing to GitHub Pages.
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for the field-by-field schema rules, severity rubric, and PR checklist. Every pull request runs `scripts/test_validate_db.py` and `scripts/validate-db.py --db firmware_database.json` in CI before merge.
 
 ## License
 
