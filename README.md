@@ -4,7 +4,7 @@
 
 ![Active](https://img.shields.io/badge/Active-569cd6?style=flat-square)
 ![Schema v2](https://img.shields.io/badge/schema-v2-d4a843?style=flat-square)
-![MIT OR Apache-2.0](https://img.shields.io/badge/license-MIT_OR_Apache--2.0-000000?style=flat-square)
+![Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-000000?style=flat-square)
 ![CyberSecure](https://img.shields.io/badge/CyberSecure-Nocta_Dark-000000?style=flat-square)
 
 </div>
@@ -111,10 +111,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the field-by-field schema rules, seve
 
 ## License
 
-MIT OR Apache-2.0
+Licensed under the [Apache License 2.0](LICENSE). You may use, modify and redistribute this project, including commercially, provided you keep the copyright notice and the [NOTICE](NOTICE) file, credit the original project and author (earnerbaymalay), and state any changes you made. The name "HWCert Firmware DB" and related branding are not licensed for use as the name of a derivative product.
 
----
+If you build on HWCert Firmware DB, please link to https://github.com/earnerbaymalay/hwcert-firmware-db in your README or credits screen.
 
-<div align="center">
-  <sub>CyberSecure · Nocta (`#d4a843` / `#569cd6`) · Deployed via GitHub Pages</sub>
-</div>
